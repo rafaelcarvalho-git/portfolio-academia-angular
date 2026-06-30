@@ -4,7 +4,6 @@
   
   **Website institucional para exibição de modalidades, planos e informações de uma academia.**
 
-  [![Vercel](https://img.shields.io/badge/Vercel-Deploy_Ativo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-academia-angular.vercel.app/)
   [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
   [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
   [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
