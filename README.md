@@ -1,59 +1,37 @@
-# PortfolioAcademiaAngular
+<div align="center">  
+  # 🏋️‍♂️ Portfolio Academia
+  
+  **Website institucional para exibição de modalidades, planos e informações de uma academia.**
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.4.
+  [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+  [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+  [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+  [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 
-## Development server
+</div>
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 🚀 Sobre o Projeto
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Website institucional estilo portfólio desenvolvido para o setor de fitness e academias. O objetivo principal foi aplicar conceitos de SPA (Single Page Application) utilizando a estrutura modular do Angular, componentização limpa e estilização responsiva.
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## ✨ Funcionalidades Principais
 
-```bash
-ng generate component component-name
-```
+- 📋 **Seção Sobre (`about`):** Apresentação da infraestrutura, foco e história da academia.
+- 🥊 **Modalidades (`modalities`):** Catálogo visual dos treinos oferecidos (Musculação, Muay Thai, Zumba, Pilates e Dança).
+- 💰 **Planos e Preços (`prices`):** Exibição estruturada dos pacotes e mensalidades disponíveis.
+- 📱 **Interface Responsiva:** Adaptação fluida para dispositivos móveis e desktops através do Bootstrap.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## 🛠️ Tech Stack
 
-## Building
+- **Framework:** [Angular](https://angular.io/)
+- **Linguagem:** [TypeScript](https://www.typescriptlang.org/)
+- **Estilização:** Bootstrap & SCSS
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
