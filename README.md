@@ -1,15 +1,24 @@
-<div align="center">  
+<div align="center">
+
   # 🏋️‍♂️ Portfolio Academia
   
   **Website institucional para exibição de modalidades, planos e informações de uma academia.**
 
+  [![Vercel](https://img.shields.io/badge/Vercel-Deploy_Ativo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-academia-angular.vercel.app/)
   [![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.io/)
   [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
   [![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
   [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
-  [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 
 </div>
+
+---
+
+## 🌐 Live Demo
+
+Acesse a aplicação em produção e teste as funcionalidades em tempo real:
+
+🔗 **[Visitar Portfolio Academia na Vercel](https://portfolio-academia-angular.vercel.app/)**
 
 ---
 
@@ -33,5 +42,6 @@ Website institucional estilo portfólio desenvolvido para o setor de fitness e a
 - **Framework:** [Angular](https://angular.io/)
 - **Linguagem:** [TypeScript](https://www.typescriptlang.org/)
 - **Estilização:** Bootstrap & SCSS
+- **Deploy:** Vercel
 
 ---
